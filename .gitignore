@@ -1,0 +1,6 @@
+ocean_env/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.DS_Store
